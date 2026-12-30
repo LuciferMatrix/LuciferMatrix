@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="106" viewBox="0 0 880 106" role="img" aria-label="Moon phases footer — LuciferMatrix">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#09070f"/>
+      <stop offset="50%" stop-color="#120e22"/>
+      <stop offset="100%" stop-color="#09070f"/>
+    </linearGradient>
+    <linearGradient id="arcLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8f74ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#8f74ff" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#8f74ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="fullGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="65%" stop-color="#cfc6ff"/>
+      <stop offset="100%" stop-color="#8f74ff"/>
+    </radialGradient>
+    <filter id="mGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .breathe { animation: breathe 4.2s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.78; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="105" rx="14" fill="url(#fbg)" stroke="#221b38" stroke-width="1"/>
+
+  <!-- Subtle connecting line -->
+  <line x1="160" y1="44" x2="720" y2="44" stroke="url(#arcLine)" stroke-width="1"/>
+
+  <!-- 5 moon phases centered -->
+  <!-- 1: New Moon -->
+  <circle cx="316" cy="44" r="9.5" fill="#100c1e" stroke="#4f4279" stroke-width="1.2"/>
+
+  <!-- 2: Waxing Crescent -->
+  <g transform="translate(378, 44)">
+    <circle r="10.5" fill="#100c1e" stroke="#6f5db0" stroke-width="1"/>
+    <path d="M0 -10.5 A10.5 10.5 0 0 1 0 10.5 A6.2 10.5 0 0 0 0 -10.5 Z" fill="#cfc6ff"/>
+  </g>
+
+  <!-- 3: Full Moon (glowing center) -->
+  <g class="breathe" transform="translate(440, 44)" filter="url(#mGlow)">
+    <circle r="14" fill="url(#fullGlow)"/>
+  </g>
+
+  <!-- 4: Waning Crescent -->
+  <g transform="translate(502, 44)">
+    <circle r="10.5" fill="#100c1e" stroke="#6f5db0" stroke-width="1"/>
+    <path d="M0 -10.5 A10.5 10.5 0 0 0 0 10.5 A6.2 10.5 0 0 1 0 -10.5 Z" fill="#cfc6ff"/>
+  </g>
+
+  <!-- 5: New Moon -->
+  <circle cx="564" cy="44" r="9.5" fill="#100c1e" stroke="#4f4279" stroke-width="1.2"/>
+
+  <!-- Caption -->
+  <text x="440" y="80" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="2.2" fill="#8f85b4">BUILT BETWEEN MIDNIGHT &amp; FIRST LIGHT  ·  @LUCIFERMATRIX</text>
+</svg>
