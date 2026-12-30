@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-label="LuciferMatrix developer profile configuration">
+  <defs>
+    <linearGradient id="winBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0913"/>
+      <stop offset="100%" stop-color="#110d20"/>
+    </linearGradient>
+    <radialGradient id="cornerMoon" cx="92%" cy="82%" r="36%">
+      <stop offset="0%" stop-color="#8f74ff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0b0913" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="winClip">
+      <rect x="0.5" y="0.5" width="879" height="247" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#winClip)">
+    <rect width="880" height="248" fill="url(#winBg)"/>
+    <rect width="880" height="248" fill="url(#cornerMoon)"/>
+
+    <!-- Window title bar -->
+    <rect width="880" height="38" fill="#130f22"/>
+    <line x1="0" y1="38" x2="880" y2="38" stroke="#241d3b" stroke-width="1"/>
+
+    <!-- Window controls -->
+    <circle cx="22" cy="19" r="4.8" fill="#3a2f5d"/>
+    <circle cx="38" cy="19" r="4.8" fill="#524182"/>
+    <circle cx="54" cy="19" r="4.8" fill="#8f74ff"/>
+
+    <!-- Filename -->
+    <text x="440" y="23" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#9a90bd">~/lucifer-matrix/profile.ts</text>
+    <text x="854" y="23" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1" fill="#635886">TS</text>
+
+    <!-- Faint decorative crescent watermark bottom-right -->
+    <g transform="translate(768, 160)" opacity="0.13">
+      <circle cx="28" cy="28" r="28" fill="#a78bfa"/>
+      <circle cx="39" cy="20" r="24" fill="#100c1e"/>
+    </g>
+
+    <!-- Line numbers + code -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+      <!-- Line numbers -->
+      <g fill="#463d66" text-anchor="end">
+        <text x="40" y="68">01</text>
+        <text x="40" y="90">02</text>
+        <text x="40" y="112">03</text>
+        <text x="40" y="134">04</text>
+        <text x="40" y="156">05</text>
+        <text x="40" y="178">06</text>
+        <text x="40" y="200">07</text>
+        <text x="40" y="222">08</text>
+      </g>
+
+      <!-- Subtle vertical gutter -->
+      <line x1="54" y1="52" x2="54" y2="232" stroke="#1f1835" stroke-width="1"/>
+
+      <!-- Code lines -->
+      <text x="72" y="68">
+        <tspan fill="#a78bfa">const</tspan>
+        <tspan fill="#f1f2f7"> developer</tspan>
+        <tspan fill="#7c72a3"> = {</tspan>
+      </text>
+
+      <text x="72" y="90">
+        <tspan fill="#8f74ff">  handle</tspan>
+        <tspan fill="#7c72a3">:    </tspan>
+        <tspan fill="#e2d9ff">"LuciferMatrix"</tspan>
+        <tspan fill="#7c72a3">,</tspan>
+      </text>
+
+      <text x="72" y="112">
+        <tspan fill="#8f74ff">  focus</tspan>
+        <tspan fill="#7c72a3">:     [</tspan>
+        <tspan fill="#e2d9ff">"3D Web"</tspan>
+        <tspan fill="#7c72a3">, </tspan>
+        <tspan fill="#e2d9ff">"Creative UI"</tspan>
+        <tspan fill="#7c72a3">, </tspan>
+        <tspan fill="#e2d9ff">"Win32 / DirectX 11"</tspan>
+        <tspan fill="#7c72a3">],</tspan>
+      </text>
+
+      <text x="72" y="134">
+        <tspan fill="#8f74ff">  core</tspan>
+        <tspan fill="#7c72a3">:      [</tspan>
+        <tspan fill="#e2d9ff">"TypeScript"</tspan>
+        <tspan fill="#7c72a3">, </tspan>
+        <tspan fill="#e2d9ff">"React 19"</tspan>
+        <tspan fill="#7c72a3">, </tspan>
+        <tspan fill="#e2d9ff">"Three.js"</tspan>
+        <tspan fill="#7c72a3">, </tspan>
+        <tspan fill="#e2d9ff">"C / C++"</tspan>
+        <tspan fill="#7c72a3">],</tspan>
+      </text>
+
+      <text x="72" y="156">
+        <tspan fill="#8f74ff">  craft</tspan>
+        <tspan fill="#7c72a3">:     </tspan>
+        <tspan fill="#e2d9ff">"Dark minimalism, motion &amp; atmospheric lighting"</tspan>
+        <tspan fill="#7c72a3">,</tspan>
+      </text>
+
+      <text x="72" y="178">
+        <tspan fill="#8f74ff">  currently</tspan>
+        <tspan fill="#7c72a3">: </tspan>
+        <tspan fill="#e2d9ff">"Shipping interactive portfolios &amp; graphics tools"</tspan>
+        <tspan fill="#7c72a3">,</tspan>
+      </text>
+
+      <text x="72" y="200">
+        <tspan fill="#8f74ff">  discord</tspan>
+        <tspan fill="#7c72a3">:   </tspan>
+        <tspan fill="#c4b5fd">"discord.gg/9f7TaaAPqD"</tspan>
+        <tspan fill="#7c72a3">,</tspan>
+      </text>
+
+      <text x="72" y="222">
+        <tspan fill="#7c72a3">}</tspan>
+        <tspan fill="#a78bfa"> as const</tspan>
+        <tspan fill="#7c72a3">;</tspan>
+        <tspan fill="#5c537d">  // built in phases</tspan>
+      </text>
+    </g>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="247" rx="14" fill="none" stroke="#241d3b" stroke-width="1"/>
+</svg>
